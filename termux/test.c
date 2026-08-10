@@ -505,7 +505,8 @@ int main(void)
     system("clear");
     printf("==========================================\n");
     printf("          CTF DEV MANAGER v%s\n", VERSION);
-    printf("==========================================\n\nBy cpkakaping\n\n");
+    printf("==========================================\n\n\n\n");
+    puts("By cpkakaping\n");
 
     if (!is_termux())
     {
